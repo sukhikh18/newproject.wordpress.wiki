@@ -1,5 +1,6 @@
 ## Development
 - [ ] Поднять локально [заготовку](https://github.com/nikolays93/newproject.wordpress)
+- [ ] Установить WordPress
 - [ ] Инициализировать пустой репозиторий
 - [ ] Установить необходимые плагины: `cyr3lat, QueryMonitor, Clearfy, All In One WP Security & Firewall`
 - [ ] Провести основные настройки: Настроить правила ЧПУ, запретить комментарии записей, настроить политику безопасности
